@@ -1,0 +1,13 @@
+﻿# Default ignored files
+/shelf/
+/workspace.xml
+# Rider ignored files
+/modules.xml
+/projectSettingsUpdater.xml
+/.idea.youtube-game-.iml
+/contentModel.xml
+# Datasource local storage ignored files
+/../../../../../../../:\UnityProjects\YouTube_project\youtube-game-\.idea\.idea.youtube-game-\.idea/dataSources/
+/dataSources.local.xml
+# Editor-based HTTP Client requests
+/httpRequests/
